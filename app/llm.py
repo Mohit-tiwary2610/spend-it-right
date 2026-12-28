@@ -61,7 +61,7 @@ def rephrase(facts: str) -> str | None:
     """Friendlier wording. Rejected outright if it introduces any number not in the facts."""
     out = complete(
         "You are a capable media-planning colleague. Rewrite the message below in warm, direct, plain English, "
-        "at most 90 words. Keep every creator code, figure and caveat exactly as written. Add no facts and no "
+        "at most 90 words. Keep every creator code, figure and caveat exactly as written. No greeting or sign-off. Add no facts and no "
         "numbers. Return only the message.", facts)
     if not out or not numbers_in(out) <= numbers_in(facts):
         return None
