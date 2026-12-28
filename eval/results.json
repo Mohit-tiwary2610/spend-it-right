@@ -1,0 +1,1105 @@
+{
+ "split": {
+  "cutoff": "2026-07-10",
+  "train_posts": 1665,
+  "test_posts": 1111,
+  "test_creators": 55
+ },
+ "errors": {
+  "trained model": {
+   "median_log_error": 0.568,
+   "mean_log_error": 0.758,
+   "typical_factor": 1.76,
+   "n": 1111
+  },
+  "creator's recent average": {
+   "median_log_error": 0.753,
+   "mean_log_error": 1.004,
+   "typical_factor": 2.12,
+   "n": 1111
+  },
+  "creator's recent median": {
+   "median_log_error": 0.609,
+   "mean_log_error": 0.824,
+   "typical_factor": 1.84,
+   "n": 1111
+  },
+  "recent median, same format": {
+   "median_log_error": 0.553,
+   "mean_log_error": 0.769,
+   "typical_factor": 1.74,
+   "n": 1111
+  }
+ },
+ "model_vs": {
+  "creator's recent average": {
+   "reduction": 0.2456,
+   "ci95": [
+    0.1647,
+    0.3363
+   ],
+   "rank_corr_of_lift": 0.471
+  },
+  "creator's recent median": {
+   "reduction": 0.0656,
+   "ci95": [
+    0.0331,
+    0.1006
+   ],
+   "rank_corr_of_lift": 0.328
+  },
+  "recent median, same format": {
+   "reduction": 0.0108,
+   "ci95": [
+    -0.0027,
+    0.0249
+   ],
+   "rank_corr_of_lift": 0.169
+  }
+ },
+ "llm_sample": {
+  "n": 200,
+  "language model guess": {
+   "median_log_error": 0.623,
+   "mean_log_error": 0.751,
+   "typical_factor": 1.87,
+   "n": 200
+  },
+  "trained model": {
+   "median_log_error": 0.597,
+   "mean_log_error": 0.74,
+   "typical_factor": 1.82,
+   "n": 200
+  },
+  "creator's recent average": {
+   "median_log_error": 0.736,
+   "mean_log_error": 0.935,
+   "typical_factor": 2.09,
+   "n": 200
+  },
+  "recent median, same format": {
+   "median_log_error": 0.579,
+   "mean_log_error": 0.775,
+   "typical_factor": 1.78,
+   "n": 200
+  },
+  "model_vs_llm": {
+   "reduction": 0.0115,
+   "ci95": [
+    -0.0252,
+    0.0475
+   ]
+  }
+ },
+ "calibration": {
+  "target": 0.8,
+  "overall": 0.805,
+  "short": 0.807,
+  "long": 0.803,
+  "below_range": 0.104,
+  "above_range": 0.092,
+  "median_high_over_low": 11.1,
+  "by_category": {
+   "beauty": {
+    "coverage": 0.741,
+    "n": 58
+   },
+   "coding": {
+    "coverage": 0.799,
+    "n": 402
+   },
+   "fashion": {
+    "coverage": 0.859,
+    "n": 78
+   },
+   "gadgets": {
+    "coverage": 0.804,
+    "n": 515
+   }
+  }
+ },
+ "errors_by_format": {
+  "short": {
+   "trained model": {
+    "median_log_error": 0.601,
+    "mean_log_error": 0.788,
+    "typical_factor": 1.82,
+    "n": 554
+   },
+   "recent median, same format": {
+    "median_log_error": 0.599,
+    "mean_log_error": 0.804,
+    "typical_factor": 1.82,
+    "n": 554
+   }
+  },
+  "long": {
+   "trained model": {
+    "median_log_error": 0.536,
+    "mean_log_error": 0.729,
+    "typical_factor": 1.71,
+    "n": 557
+   },
+   "recent median, same format": {
+    "median_log_error": 0.498,
+    "mean_log_error": 0.734,
+    "typical_factor": 1.65,
+    "n": 557
+   }
+  }
+ },
+ "without_follower_count": {
+  "median_log_error": 0.565,
+  "mean_log_error": 0.758,
+  "typical_factor": 1.76,
+  "n": 1111
+ },
+ "engagement_rate_mae": {
+  "model": 0.0101,
+  "global median": 0.0127
+ },
+ "plan_test": {
+  "blend": {
+   "rows": [
+    {
+     "brief": "sunscreen",
+     "budget": 600000,
+     "eligible_creators": 6,
+     "our_views": 669699,
+     "most_followed_views": 702905,
+     "our_spend": 594500,
+     "most_followed_spend": 590500,
+     "ratio": 0.95,
+     "predicted_low": 433971,
+     "predicted_mid": 932035,
+     "predicted_high": 2250978,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "sunscreen",
+     "budget": 1000000,
+     "eligible_creators": 6,
+     "our_views": 751887,
+     "most_followed_views": 751887,
+     "our_spend": 669000,
+     "most_followed_spend": 669000,
+     "ratio": 1.0,
+     "predicted_low": 496591,
+     "predicted_mid": 1040290,
+     "predicted_high": 2403682,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "makeup",
+     "budget": 600000,
+     "eligible_creators": 10,
+     "our_views": 683975,
+     "most_followed_views": 728253,
+     "our_spend": 596000,
+     "most_followed_spend": 600000,
+     "ratio": 0.94,
+     "predicted_low": 521144,
+     "predicted_mid": 1117945,
+     "predicted_high": 3178950,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "makeup",
+     "budget": 1000000,
+     "eligible_creators": 10,
+     "our_views": 844945,
+     "most_followed_views": 973520,
+     "our_spend": 758000,
+     "most_followed_spend": 805500,
+     "ratio": 0.87,
+     "predicted_low": 644555,
+     "predicted_mid": 1374887,
+     "predicted_high": 3645273,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "clothing",
+     "budget": 600000,
+     "eligible_creators": 9,
+     "our_views": 751010,
+     "most_followed_views": 867794,
+     "our_spend": 565000,
+     "most_followed_spend": 598500,
+     "ratio": 0.87,
+     "predicted_low": 426666,
+     "predicted_mid": 938079,
+     "predicted_high": 2845024,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "clothing",
+     "budget": 1000000,
+     "eligible_creators": 9,
+     "our_views": 751010,
+     "most_followed_views": 881449,
+     "our_spend": 565000,
+     "most_followed_spend": 622500,
+     "ratio": 0.85,
+     "predicted_low": 426666,
+     "predicted_mid": 938079,
+     "predicted_high": 2845024,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "phone",
+     "budget": 600000,
+     "eligible_creators": 15,
+     "our_views": 1069179,
+     "most_followed_views": 870330,
+     "our_spend": 595000,
+     "most_followed_spend": 589500,
+     "ratio": 1.23,
+     "predicted_low": 433987,
+     "predicted_mid": 939812,
+     "predicted_high": 3081578,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "phone",
+     "budget": 1000000,
+     "eligible_creators": 15,
+     "our_views": 1716335,
+     "most_followed_views": 1491882,
+     "our_spend": 995000,
+     "most_followed_spend": 996500,
+     "ratio": 1.15,
+     "predicted_low": 753299,
+     "predicted_mid": 1649397,
+     "predicted_high": 4229839,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "earbuds",
+     "budget": 600000,
+     "eligible_creators": 16,
+     "our_views": 948637,
+     "most_followed_views": 953806,
+     "our_spend": 593000,
+     "most_followed_spend": 599000,
+     "ratio": 0.99,
+     "predicted_low": 380899,
+     "predicted_mid": 817781,
+     "predicted_high": 2566371,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "earbuds",
+     "budget": 1000000,
+     "eligible_creators": 16,
+     "our_views": 1716335,
+     "most_followed_views": 794962,
+     "our_spend": 995000,
+     "most_followed_spend": 999000,
+     "ratio": 2.16,
+     "predicted_low": 750623,
+     "predicted_mid": 1674674,
+     "predicted_high": 4236438,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "coding course",
+     "budget": 600000,
+     "eligible_creators": 18,
+     "our_views": 930115,
+     "most_followed_views": 728412,
+     "our_spend": 594500,
+     "most_followed_spend": 590500,
+     "ratio": 1.28,
+     "predicted_low": 396084,
+     "predicted_mid": 722937,
+     "predicted_high": 1567289,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "coding course",
+     "budget": 1000000,
+     "eligible_creators": 18,
+     "our_views": 1438250,
+     "most_followed_views": 999318,
+     "our_spend": 996000,
+     "most_followed_spend": 984500,
+     "ratio": 1.44,
+     "predicted_low": 710974,
+     "predicted_mid": 1277866,
+     "predicted_high": 2674580,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "AI tool",
+     "budget": 600000,
+     "eligible_creators": 31,
+     "our_views": 1183166,
+     "most_followed_views": 597823,
+     "our_spend": 598000,
+     "most_followed_spend": 598000,
+     "ratio": 1.98,
+     "predicted_low": 624361,
+     "predicted_mid": 1127704,
+     "predicted_high": 2214697,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "AI tool",
+     "budget": 1000000,
+     "eligible_creators": 31,
+     "our_views": 1670936,
+     "most_followed_views": 767668,
+     "our_spend": 992000,
+     "most_followed_spend": 999500,
+     "ratio": 2.18,
+     "predicted_low": 951654,
+     "predicted_mid": 1660415,
+     "predicted_high": 3167022,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "student laptop",
+     "budget": 600000,
+     "eligible_creators": 31,
+     "our_views": 1340837,
+     "most_followed_views": 597823,
+     "our_spend": 592500,
+     "most_followed_spend": 598000,
+     "ratio": 2.24,
+     "predicted_low": 535642,
+     "predicted_mid": 1136919,
+     "predicted_high": 3332250,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "student laptop",
+     "budget": 1000000,
+     "eligible_creators": 31,
+     "our_views": 2120264,
+     "most_followed_views": 767668,
+     "our_spend": 995500,
+     "most_followed_spend": 999500,
+     "ratio": 2.76,
+     "predicted_low": 890110,
+     "predicted_mid": 1948797,
+     "predicted_high": 5411397,
+     "inside_predicted_range": true
+    }
+   ],
+   "median_ratio": 1.19,
+   "wins": 9,
+   "ties": 2,
+   "losses": 5,
+   "inside_range": 16,
+   "n": 16
+  },
+  "followers": {
+   "rows": [
+    {
+     "brief": "sunscreen",
+     "budget": 600000,
+     "eligible_creators": 6,
+     "our_views": 292569,
+     "most_followed_views": 232856,
+     "our_spend": 595500,
+     "most_followed_spend": 546500,
+     "ratio": 1.26,
+     "predicted_low": 190041,
+     "predicted_mid": 424276,
+     "predicted_high": 1101273,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "sunscreen",
+     "budget": 1000000,
+     "eligible_creators": 6,
+     "our_views": 466050,
+     "most_followed_views": 398262,
+     "our_spend": 915500,
+     "most_followed_spend": 998500,
+     "ratio": 1.17,
+     "predicted_low": 330529,
+     "predicted_mid": 715532,
+     "predicted_high": 1761067,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "makeup",
+     "budget": 600000,
+     "eligible_creators": 10,
+     "our_views": 313565,
+     "most_followed_views": 254658,
+     "our_spend": 597000,
+     "most_followed_spend": 598500,
+     "ratio": 1.23,
+     "predicted_low": 257778,
+     "predicted_mid": 608391,
+     "predicted_high": 2123924,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "makeup",
+     "budget": 1000000,
+     "eligible_creators": 10,
+     "our_views": 484943,
+     "most_followed_views": 405015,
+     "our_spend": 969500,
+     "most_followed_spend": 999500,
+     "ratio": 1.2,
+     "predicted_low": 411666,
+     "predicted_mid": 933826,
+     "predicted_high": 2768459,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "clothing",
+     "budget": 600000,
+     "eligible_creators": 9,
+     "our_views": 337213,
+     "most_followed_views": 370963,
+     "our_spend": 581000,
+     "most_followed_spend": 596500,
+     "ratio": 0.91,
+     "predicted_low": 199375,
+     "predicted_mid": 452888,
+     "predicted_high": 1656243,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "clothing",
+     "budget": 1000000,
+     "eligible_creators": 9,
+     "our_views": 553225,
+     "most_followed_views": 601287,
+     "our_spend": 976000,
+     "most_followed_spend": 994500,
+     "ratio": 0.92,
+     "predicted_low": 322051,
+     "predicted_mid": 711821,
+     "predicted_high": 2394579,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "phone",
+     "budget": 600000,
+     "eligible_creators": 15,
+     "our_views": 755144,
+     "most_followed_views": 705457,
+     "our_spend": 530500,
+     "most_followed_spend": 600000,
+     "ratio": 1.07,
+     "predicted_low": 208304,
+     "predicted_mid": 551961,
+     "predicted_high": 2351644,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "phone",
+     "budget": 1000000,
+     "eligible_creators": 15,
+     "our_views": 1919882,
+     "most_followed_views": 858289,
+     "our_spend": 956000,
+     "most_followed_spend": 939500,
+     "ratio": 2.24,
+     "predicted_low": 1063841,
+     "predicted_mid": 2615502,
+     "predicted_high": 8996833,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "earbuds",
+     "budget": 600000,
+     "eligible_creators": 16,
+     "our_views": 786809,
+     "most_followed_views": 804043,
+     "our_spend": 594500,
+     "most_followed_spend": 577500,
+     "ratio": 0.98,
+     "predicted_low": 263680,
+     "predicted_mid": 707839,
+     "predicted_high": 2514862,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "earbuds",
+     "budget": 1000000,
+     "eligible_creators": 16,
+     "our_views": 1967191,
+     "most_followed_views": 969419,
+     "our_spend": 976000,
+     "most_followed_spend": 988500,
+     "ratio": 2.03,
+     "predicted_low": 1141927,
+     "predicted_mid": 3018426,
+     "predicted_high": 9383543,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "coding course",
+     "budget": 600000,
+     "eligible_creators": 18,
+     "our_views": 616624,
+     "most_followed_views": 343988,
+     "our_spend": 534000,
+     "most_followed_spend": 551000,
+     "ratio": 1.79,
+     "predicted_low": 237012,
+     "predicted_mid": 412655,
+     "predicted_high": 940793,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "coding course",
+     "budget": 1000000,
+     "eligible_creators": 18,
+     "our_views": 1015618,
+     "most_followed_views": 435951,
+     "our_spend": 962500,
+     "most_followed_spend": 962500,
+     "ratio": 2.33,
+     "predicted_low": 431817,
+     "predicted_mid": 726033,
+     "predicted_high": 1506282,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "AI tool",
+     "budget": 600000,
+     "eligible_creators": 31,
+     "our_views": 1147116,
+     "most_followed_views": 915416,
+     "our_spend": 567500,
+     "most_followed_spend": 599500,
+     "ratio": 1.25,
+     "predicted_low": 451716,
+     "predicted_mid": 952177,
+     "predicted_high": 2679777,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "AI tool",
+     "budget": 1000000,
+     "eligible_creators": 31,
+     "our_views": 2495208,
+     "most_followed_views": 820681,
+     "our_spend": 973500,
+     "most_followed_spend": 996500,
+     "ratio": 3.04,
+     "predicted_low": 1302957,
+     "predicted_mid": 2741634,
+     "predicted_high": 9176712,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "student laptop",
+     "budget": 600000,
+     "eligible_creators": 31,
+     "our_views": 985810,
+     "most_followed_views": 915416,
+     "our_spend": 570500,
+     "most_followed_spend": 599500,
+     "ratio": 1.08,
+     "predicted_low": 319974,
+     "predicted_mid": 714933,
+     "predicted_high": 2437303,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "student laptop",
+     "budget": 1000000,
+     "eligible_creators": 31,
+     "our_views": 2150548,
+     "most_followed_views": 820681,
+     "our_spend": 996000,
+     "most_followed_spend": 996500,
+     "ratio": 2.62,
+     "predicted_low": 1132293,
+     "predicted_mid": 2502606,
+     "predicted_high": 9026906,
+     "inside_predicted_range": true
+    }
+   ],
+   "median_ratio": 1.24,
+   "wins": 13,
+   "ties": 0,
+   "losses": 2,
+   "inside_range": 16,
+   "n": 16
+  },
+  "views": {
+   "rows": [
+    {
+     "brief": "sunscreen",
+     "budget": 600000,
+     "eligible_creators": 6,
+     "our_views": 751887,
+     "most_followed_views": 751887,
+     "our_spend": 316500,
+     "most_followed_spend": 316500,
+     "ratio": 1.0,
+     "predicted_low": 494816,
+     "predicted_mid": 1035445,
+     "predicted_high": 2405311,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "sunscreen",
+     "budget": 1000000,
+     "eligible_creators": 6,
+     "our_views": 751887,
+     "most_followed_views": 751887,
+     "our_spend": 316500,
+     "most_followed_spend": 316500,
+     "ratio": 1.0,
+     "predicted_low": 494816,
+     "predicted_mid": 1035445,
+     "predicted_high": 2405311,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "makeup",
+     "budget": 600000,
+     "eligible_creators": 10,
+     "our_views": 844945,
+     "most_followed_views": 973520,
+     "our_spend": 363500,
+     "most_followed_spend": 384000,
+     "ratio": 0.87,
+     "predicted_low": 652315,
+     "predicted_mid": 1347749,
+     "predicted_high": 3523510,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "makeup",
+     "budget": 1000000,
+     "eligible_creators": 10,
+     "our_views": 844945,
+     "most_followed_views": 973520,
+     "our_spend": 363500,
+     "most_followed_spend": 384000,
+     "ratio": 0.87,
+     "predicted_low": 652315,
+     "predicted_mid": 1347749,
+     "predicted_high": 3523510,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "clothing",
+     "budget": 600000,
+     "eligible_creators": 9,
+     "our_views": 751010,
+     "most_followed_views": 881449,
+     "our_spend": 274000,
+     "most_followed_spend": 304500,
+     "ratio": 0.85,
+     "predicted_low": 426319,
+     "predicted_mid": 935045,
+     "predicted_high": 2873986,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "clothing",
+     "budget": 1000000,
+     "eligible_creators": 9,
+     "our_views": 751010,
+     "most_followed_views": 881449,
+     "our_spend": 274000,
+     "most_followed_spend": 304500,
+     "ratio": 0.85,
+     "predicted_low": 426319,
+     "predicted_mid": 935045,
+     "predicted_high": 2873986,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "phone",
+     "budget": 600000,
+     "eligible_creators": 15,
+     "our_views": 2005228,
+     "most_followed_views": 1661136,
+     "our_spend": 596500,
+     "most_followed_spend": 593500,
+     "ratio": 1.21,
+     "predicted_low": 1016101,
+     "predicted_mid": 2097074,
+     "predicted_high": 5092386,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "phone",
+     "budget": 1000000,
+     "eligible_creators": 15,
+     "our_views": 3142550,
+     "most_followed_views": 2330783,
+     "our_spend": 994500,
+     "most_followed_spend": 998500,
+     "ratio": 1.35,
+     "predicted_low": 1418147,
+     "predicted_mid": 2901655,
+     "predicted_high": 6539606,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "earbuds",
+     "budget": 600000,
+     "eligible_creators": 16,
+     "our_views": 1999186,
+     "most_followed_views": 1368038,
+     "our_spend": 596500,
+     "most_followed_spend": 597000,
+     "ratio": 1.46,
+     "predicted_low": 964615,
+     "predicted_mid": 1868245,
+     "predicted_high": 4247488,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "earbuds",
+     "budget": 1000000,
+     "eligible_creators": 16,
+     "our_views": 3235768,
+     "most_followed_views": 1947376,
+     "our_spend": 993500,
+     "most_followed_spend": 994000,
+     "ratio": 1.66,
+     "predicted_low": 1584744,
+     "predicted_mid": 3081648,
+     "predicted_high": 6727271,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "coding course",
+     "budget": 600000,
+     "eligible_creators": 18,
+     "our_views": 9281509,
+     "most_followed_views": 2288017,
+     "our_spend": 595500,
+     "most_followed_spend": 531000,
+     "ratio": 4.06,
+     "predicted_low": 1130380,
+     "predicted_mid": 1993136,
+     "predicted_high": 4101390,
+     "inside_predicted_range": false
+    },
+    {
+     "brief": "coding course",
+     "budget": 1000000,
+     "eligible_creators": 18,
+     "our_views": 3748053,
+     "most_followed_views": 2536303,
+     "our_spend": 973500,
+     "most_followed_spend": 661500,
+     "ratio": 1.48,
+     "predicted_low": 1240235,
+     "predicted_mid": 2075036,
+     "predicted_high": 3820109,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "AI tool",
+     "budget": 600000,
+     "eligible_creators": 31,
+     "our_views": 2578528,
+     "most_followed_views": 1881735,
+     "our_spend": 595500,
+     "most_followed_spend": 593500,
+     "ratio": 1.37,
+     "predicted_low": 1446602,
+     "predicted_mid": 2491173,
+     "predicted_high": 4713372,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "AI tool",
+     "budget": 1000000,
+     "eligible_creators": 31,
+     "our_views": 3400283,
+     "most_followed_views": 2326064,
+     "our_spend": 977500,
+     "most_followed_spend": 996000,
+     "ratio": 1.46,
+     "predicted_low": 1771178,
+     "predicted_mid": 2972814,
+     "predicted_high": 5474856,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "student laptop",
+     "budget": 600000,
+     "eligible_creators": 31,
+     "our_views": 2117154,
+     "most_followed_views": 1881735,
+     "our_spend": 597000,
+     "most_followed_spend": 593500,
+     "ratio": 1.13,
+     "predicted_low": 790743,
+     "predicted_mid": 1857068,
+     "predicted_high": 5327696,
+     "inside_predicted_range": true
+    },
+    {
+     "brief": "student laptop",
+     "budget": 1000000,
+     "eligible_creators": 31,
+     "our_views": 2334138,
+     "most_followed_views": 2326064,
+     "our_spend": 994500,
+     "most_followed_spend": 996000,
+     "ratio": 1.0,
+     "predicted_low": 1267502,
+     "predicted_mid": 2290819,
+     "predicted_high": 4663565,
+     "inside_predicted_range": true
+    }
+   ],
+   "median_ratio": 1.17,
+   "wins": 9,
+   "ties": 3,
+   "losses": 4,
+   "inside_range": 15,
+   "n": 16
+  }
+ },
+ "plan_test_median_scoring": {
+  "rows": [
+   {
+    "brief": "sunscreen",
+    "budget": 600000,
+    "eligible_creators": 6,
+    "our_views": 307190,
+    "most_followed_views": 342280,
+    "our_spend": 594500,
+    "most_followed_spend": 590500,
+    "ratio": 0.9,
+    "predicted_low": 433971,
+    "predicted_mid": 932035,
+    "predicted_high": 2250978,
+    "inside_predicted_range": false
+   },
+   {
+    "brief": "sunscreen",
+    "budget": 1000000,
+    "eligible_creators": 6,
+    "our_views": 387930,
+    "most_followed_views": 387930,
+    "our_spend": 669000,
+    "most_followed_spend": 669000,
+    "ratio": 1.0,
+    "predicted_low": 496591,
+    "predicted_mid": 1040290,
+    "predicted_high": 2403682,
+    "inside_predicted_range": false
+   },
+   {
+    "brief": "makeup",
+    "budget": 600000,
+    "eligible_creators": 10,
+    "our_views": 298235,
+    "most_followed_views": 417985,
+    "our_spend": 596000,
+    "most_followed_spend": 600000,
+    "ratio": 0.71,
+    "predicted_low": 521144,
+    "predicted_mid": 1117945,
+    "predicted_high": 3178950,
+    "inside_predicted_range": false
+   },
+   {
+    "brief": "makeup",
+    "budget": 1000000,
+    "eligible_creators": 10,
+    "our_views": 473885,
+    "most_followed_views": 544035,
+    "our_spend": 758000,
+    "most_followed_spend": 805500,
+    "ratio": 0.87,
+    "predicted_low": 644555,
+    "predicted_mid": 1374887,
+    "predicted_high": 3645273,
+    "inside_predicted_range": false
+   },
+   {
+    "brief": "clothing",
+    "budget": 600000,
+    "eligible_creators": 9,
+    "our_views": 386257,
+    "most_followed_views": 444984,
+    "our_spend": 565000,
+    "most_followed_spend": 598500,
+    "ratio": 0.87,
+    "predicted_low": 426666,
+    "predicted_mid": 938079,
+    "predicted_high": 2845024,
+    "inside_predicted_range": false
+   },
+   {
+    "brief": "clothing",
+    "budget": 1000000,
+    "eligible_creators": 9,
+    "our_views": 386257,
+    "most_followed_views": 458271,
+    "our_spend": 565000,
+    "most_followed_spend": 622500,
+    "ratio": 0.84,
+    "predicted_low": 426666,
+    "predicted_mid": 938079,
+    "predicted_high": 2845024,
+    "inside_predicted_range": false
+   },
+   {
+    "brief": "phone",
+    "budget": 600000,
+    "eligible_creators": 15,
+    "our_views": 767730,
+    "most_followed_views": 568350,
+    "our_spend": 595000,
+    "most_followed_spend": 589500,
+    "ratio": 1.35,
+    "predicted_low": 433987,
+    "predicted_mid": 939812,
+    "predicted_high": 3081578,
+    "inside_predicted_range": true
+   },
+   {
+    "brief": "phone",
+    "budget": 1000000,
+    "eligible_creators": 15,
+    "our_views": 1229500,
+    "most_followed_views": 963170,
+    "our_spend": 995000,
+    "most_followed_spend": 996500,
+    "ratio": 1.28,
+    "predicted_low": 753299,
+    "predicted_mid": 1649397,
+    "predicted_high": 4229839,
+    "inside_predicted_range": true
+   },
+   {
+    "brief": "earbuds",
+    "budget": 600000,
+    "eligible_creators": 16,
+    "our_views": 664480,
+    "most_followed_views": 543370,
+    "our_spend": 593000,
+    "most_followed_spend": 599000,
+    "ratio": 1.22,
+    "predicted_low": 380899,
+    "predicted_mid": 817781,
+    "predicted_high": 2566371,
+    "inside_predicted_range": true
+   },
+   {
+    "brief": "earbuds",
+    "budget": 1000000,
+    "eligible_creators": 16,
+    "our_views": 1229500,
+    "most_followed_views": 513640,
+    "our_spend": 995000,
+    "most_followed_spend": 999000,
+    "ratio": 2.39,
+    "predicted_low": 750623,
+    "predicted_mid": 1674674,
+    "predicted_high": 4236438,
+    "inside_predicted_range": true
+   },
+   {
+    "brief": "coding course",
+    "budget": 600000,
+    "eligible_creators": 18,
+    "our_views": 645965,
+    "most_followed_views": 466485,
+    "our_spend": 594500,
+    "most_followed_spend": 590500,
+    "ratio": 1.38,
+    "predicted_low": 396084,
+    "predicted_mid": 722937,
+    "predicted_high": 1567289,
+    "inside_predicted_range": true
+   },
+   {
+    "brief": "coding course",
+    "budget": 1000000,
+    "eligible_creators": 18,
+    "our_views": 987470,
+    "most_followed_views": 656650,
+    "our_spend": 996000,
+    "most_followed_spend": 984500,
+    "ratio": 1.5,
+    "predicted_low": 710974,
+    "predicted_mid": 1277866,
+    "predicted_high": 2674580,
+    "inside_predicted_range": true
+   },
+   {
+    "brief": "AI tool",
+    "budget": 600000,
+    "eligible_creators": 31,
+    "our_views": 538550,
+    "most_followed_views": 516695,
+    "our_spend": 598000,
+    "most_followed_spend": 598000,
+    "ratio": 1.04,
+    "predicted_low": 624361,
+    "predicted_mid": 1127704,
+    "predicted_high": 2214697,
+    "inside_predicted_range": false
+   },
+   {
+    "brief": "AI tool",
+    "budget": 1000000,
+    "eligible_creators": 31,
+    "our_views": 1029330,
+    "most_followed_views": 629010,
+    "our_spend": 992000,
+    "most_followed_spend": 999500,
+    "ratio": 1.64,
+    "predicted_low": 951654,
+    "predicted_mid": 1660415,
+    "predicted_high": 3167022,
+    "inside_predicted_range": true
+   },
+   {
+    "brief": "student laptop",
+    "budget": 600000,
+    "eligible_creators": 31,
+    "our_views": 854030,
+    "most_followed_views": 516695,
+    "our_spend": 592500,
+    "most_followed_spend": 598000,
+    "ratio": 1.65,
+    "predicted_low": 535642,
+    "predicted_mid": 1136919,
+    "predicted_high": 3332250,
+    "inside_predicted_range": true
+   },
+   {
+    "brief": "student laptop",
+    "budget": 1000000,
+    "eligible_creators": 31,
+    "our_views": 1436750,
+    "most_followed_views": 629010,
+    "our_spend": 995500,
+    "most_followed_spend": 999500,
+    "ratio": 2.28,
+    "predicted_low": 890110,
+    "predicted_mid": 1948797,
+    "predicted_high": 5411397,
+    "inside_predicted_range": true
+   }
+  ],
+  "median_ratio": 1.25,
+  "wins": 10,
+  "ties": 1,
+  "losses": 5,
+  "inside_range": 9,
+  "n": 16
+ },
+ "trend_backtest": {
+  "holt": 0.0239,
+  "last_week": 0.0328,
+  "8_week_mean": 0.0312,
+  "n": 63
+ }
+}

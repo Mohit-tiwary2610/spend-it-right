@@ -1,0 +1,5 @@
+# one creator per line:  @handle,category,language
+# categories: beauty fashion lifestyle mens-fashion gadgets coding
+# Replace these placeholders with real public creator handles.
+@examplebeautyhandle,beauty,hi
+@exampletechhandle,gadgets,en

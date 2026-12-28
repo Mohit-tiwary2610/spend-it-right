@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spend It Right: creator campaign co-pilot</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark">₹</span> Spend It Right</div>
+  <div class="meta"><span id="status">Starting…</span><button id="reset" class="ghost">New campaign</button></div>
+</header>
+<main>
+  <section class="talk" aria-label="Conversation">
+    <div id="log" aria-live="polite"></div>
+    <div id="chips"></div>
+    <form id="form">
+      <input id="input" autocomplete="off" maxlength="500" aria-label="Message"
+             placeholder="We are launching a sunscreen for college students, ₹10 lakh">
+      <button type="submit" id="send">Send</button>
+    </form>
+  </section>
+  <section class="plan" id="plan" aria-label="Spending plan">
+    <div class="empty">
+      <h1>Say what you want to achieve.<br>I will tell you where the money should go.</h1>
+      <p>No filters and no forms. One sentence is enough. You can question every choice before you approve it.</p>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

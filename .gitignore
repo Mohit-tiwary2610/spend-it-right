@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+data_mine/
+eval_mine/
+channels.txt
+submission/demo.mp4
+*.zip

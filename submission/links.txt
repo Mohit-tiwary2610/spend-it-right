@@ -1,0 +1,3 @@
+GitHub repository: PASTE_YOUR_GITHUB_URL
+Live prototype: PASTE_YOUR_RENDER_URL
+Note: free hosting sleeps when idle, so the first load can take about a minute.
