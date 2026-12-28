@@ -1,3 +1,2 @@
-GitHub repository: PASTE_YOUR_GITHUB_URL
-Live prototype: PASTE_YOUR_RENDER_URL
-Note: free hosting sleeps when idle, so the first load can take about a minute.
+GitHub repository: https://github.com/Mohit-tiwary2610/spend-it-right
+Live prototype: https://spend-it-right-lovat.vercel.app
